@@ -2,58 +2,55 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Product Selling Website</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="TrendUp men's outerwear storefront demonstration.">
+  <title>Home | TrendUp</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header>
-    <h1>TrendUp - Men's Outfits</h1>
-  </header>
-
-  <nav aria-label="Main navigation"><a href="index.html" aria-current="page">Home</a><a href="products.html">Products</a><a href="gallery.html">Gallery</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
-
-  <section id="home">
-    <h2>Welcome to E-</h2>
-    <p>This is a sample product selling website. Explore our products and find great deals.</p>
-  </section>
-
-  <section id="product">
-    <div class="product">
-
-
-
-        <div class="product-item">
-        <img src="assets/olive-jacket.svg" alt="Product 1" width="800">
-      </div>
-      <div class="product-item">
-        <img src="assets/black-leather-jacket.svg" alt="Product 1" width="800">
-      </div>
-      <div class="product-item">
-        <img src="assets/green-zipper.svg" alt="Product 1" width="800">
-      </div>
-      <div class="product-item">
-        <img src="assets/black-zipper.svg" alt="Product 1" width="800">
-      </div>
-      <div class="product-item">
-        <img src="assets/moto-jacket.svg" alt="Product 1" width="800">
-      </div>
-      <div class="product-item">
-        <img src="assets/blue-denim-jacket.svg" alt="Product 1" width="800">
-      </div>
-      <div class="product-item">
-        <img src="assets/puffer-jacket.svg" alt="Product 1" width="800">
-      </div>
-      <div class="product-item">
-        <img src="assets/blue-casual-jacket.svg" alt="Product 1" width="800">
-      </div>
-
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">TrendUp<span>Men's outfits</span></a>
+      <nav aria-label="Main navigation"><a href="index.html" aria-current="page">Home</a><a href="products.html">Products</a><a href="gallery.html">Gallery</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
     </div>
-  </section>
-
-  <footer>
-    <p>&copy; 2023 TrendUp Stock</p>
+  </header>
+  <main class="wrap" id="main-content">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">The outerwear edit</p>
+        <h1>Everyday layers.<br>Elevated style.</h1>
+        <p class="lead">Discover TrendUp's original collection of men's jackets and zippered layers, from denim and casual styles to statement leather-look designs.</p>
+        <div class="actions"><a class="button" href="products.html">Explore collection</a><a class="button secondary" href="about.html">Discover TrendUp</a></div>
+      </div>
+      <div class="hero-visual"><img src="assets/olive-jacket.svg" alt="Olive field jacket illustration" width="360" height="400"><span class="hero-badge">Featured · Olive jacket</span></div>
+    </section>
+    <section class="section">
+      <div class="section-head"><div><p class="eyebrow">Selected styles</p><h2>Find your next layer.</h2></div><a href="products.html">View all 8 styles →</a></div>
+      <ul class="grid">
+      <li class="card" data-price="7899" data-name="olive jacket">
+        <img src="assets/olive-jacket.svg" alt="Olive Jacket illustration" width="360" height="400" loading="lazy">
+        <div class="card-body"><h3>Olive Jacket</h3><p class="price">Rs. 7,899</p></div>
+      </li>
+      <li class="card" data-price="1299" data-name="black leather jacket">
+        <img src="assets/black-leather-jacket.svg" alt="Black Leather Jacket illustration" width="360" height="400" loading="lazy">
+        <div class="card-body"><h3>Black Leather Jacket</h3><p class="price">Rs. 1,299</p></div>
+      </li>
+      <li class="card" data-price="499" data-name="blue denim jacket">
+        <img src="assets/blue-denim-jacket.svg" alt="Blue Denim Jacket illustration" width="360" height="400" loading="lazy">
+        <div class="card-body"><h3>Blue Denim Jacket</h3><p class="price">Rs. 499</p></div>
+      </li>
+      <li class="card" data-price="1499" data-name="puffer zipper jacket">
+        <img src="assets/puffer-jacket.svg" alt="Puffer Zipper Jacket illustration" width="360" height="400" loading="lazy">
+        <div class="card-body"><h3>Puffer Zipper Jacket</h3><p class="price">Rs. 1,499</p></div>
+      </li>
+      </ul>
+      <p class="note">This is a demonstration storefront. The catalog, sample prices and illustrations are provided for browsing, not real purchases.</p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>TrendUp · Men's outerwear</p><p>Demonstration storefront · Sample prices only</p>
+    </div>
   </footer>
 </body>
 </html>
-
