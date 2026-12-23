@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 400" role="img" aria-labelledby="title">
+  <title id="title">Blue Denim Jacket illustration</title>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#f3eee4"/><stop offset="1" stop-color="#e7ded0"/></linearGradient><linearGradient id="cloth" x2="1" y2="1"><stop stop-color="#4d6f8d"/><stop offset="1" stop-color="#304b66"/></linearGradient></defs>
+  <rect width="360" height="400" rx="18" fill="url(#bg)"/>
+  <circle cx="180" cy="185" r="142" fill="white" opacity=".25"/>
+  <ellipse cx="180" cy="324" rx="115" ry="16" fill="#1d2927" opacity=".11"/>
+  <path d="M144 65 L100 78 L62 124 L31 268 L74 283 L103 180 L99 294 Q180 310 261 294 L257 180 L286 283 L329 268 L298 124 L260 78 L216 65 Q180 91 144 65 Z" fill="url(#cloth)" stroke="#304b66" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M99 84 L116 143 L103 180 M261 84 L244 143 L257 180 M31 268 L74 283 M286 283 L329 268" stroke="#a3b9cd" stroke-width="2" opacity=".7" fill="none"/>
+  <path d="M144 64 L180 101 L216 64 L206 116 L180 109 L154 116 Z" fill="#304b66" stroke="#a3b9cd"/>
+  <path d="M180 101 V300" stroke="#a3b9cd" stroke-width="2" fill="none"/>
+  <path d="M177 106 H183 V117 H177 Z" fill="#a3b9cd"/>
+  <path d="M110 123 L166 133 L166 166 L110 157 Z M250 123 L194 133 L194 166 L250 157 Z" fill="#304b66" stroke="#a3b9cd" stroke-width="2"/><path d="M119 167 L122 274 M241 167 L238 274" stroke="#a3b9cd" stroke-dasharray="4 5" fill="none"/>
+  <path d="M100 282 Q180 298 260 282" stroke="#a3b9cd" stroke-width="2" fill="none" opacity=".65"/>
+</svg>

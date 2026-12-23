@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 400" role="img" aria-labelledby="title">
+  <title id="title">Puffer Zipper Jacket illustration</title>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#f3eee4"/><stop offset="1" stop-color="#e7ded0"/></linearGradient><linearGradient id="cloth" x2="1" y2="1"><stop stop-color="#d0a47c"/><stop offset="1" stop-color="#a57555"/></linearGradient></defs>
+  <rect width="360" height="400" rx="18" fill="url(#bg)"/>
+  <circle cx="180" cy="185" r="142" fill="white" opacity=".25"/>
+  <ellipse cx="180" cy="324" rx="115" ry="16" fill="#1d2927" opacity=".11"/>
+  <path d="M144 65 L100 78 L62 124 L31 268 L74 283 L103 180 L99 294 Q180 310 261 294 L257 180 L286 283 L329 268 L298 124 L260 78 L216 65 Q180 91 144 65 Z" fill="url(#cloth)" stroke="#a57555" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M99 84 L116 143 L103 180 M261 84 L244 143 L257 180 M31 268 L74 283 M286 283 L329 268" stroke="#eee3cd" stroke-width="2" opacity=".7" fill="none"/>
+  <path d="M155 65 L155 48 Q180 34 205 48 L205 65 L180 90 Z" fill="#a57555" stroke="#eee3cd"/>
+  <path d="M180 101 V300" stroke="#eee3cd" stroke-width="2" fill="none"/>
+  <path d="M177 106 H183 V117 H177 Z" fill="#eee3cd"/>
+  <path d="M 100 135 Q180 145 260 135" fill="none" stroke="#a57555" opacity=".7" stroke-width="2"/><path d="M 100 165 Q180 175 260 165" fill="none" stroke="#a57555" opacity=".7" stroke-width="2"/><path d="M 100 195 Q180 205 260 195" fill="none" stroke="#a57555" opacity=".7" stroke-width="2"/><path d="M 100 225 Q180 235 260 225" fill="none" stroke="#a57555" opacity=".7" stroke-width="2"/><path d="M 100 255 Q180 265 260 255" fill="none" stroke="#a57555" opacity=".7" stroke-width="2"/>
+  <path d="M100 282 Q180 298 260 282" stroke="#eee3cd" stroke-width="2" fill="none" opacity=".65"/>
+</svg>

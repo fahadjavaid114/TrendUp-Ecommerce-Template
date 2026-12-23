@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 400" role="img" aria-labelledby="title">
+  <title id="title">Moto-Racing Faux Leather Jacket illustration</title>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#f3eee4"/><stop offset="1" stop-color="#e7ded0"/></linearGradient><linearGradient id="cloth" x2="1" y2="1"><stop stop-color="#5c433c"/><stop offset="1" stop-color="#382a27"/></linearGradient></defs>
+  <rect width="360" height="400" rx="18" fill="url(#bg)"/>
+  <circle cx="180" cy="185" r="142" fill="white" opacity=".25"/>
+  <ellipse cx="180" cy="324" rx="115" ry="16" fill="#1d2927" opacity=".11"/>
+  <path d="M144 65 L100 78 L62 124 L31 268 L74 283 L103 180 L99 294 Q180 310 261 294 L257 180 L286 283 L329 268 L298 124 L260 78 L216 65 Q180 91 144 65 Z" fill="url(#cloth)" stroke="#382a27" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M99 84 L116 143 L103 180 M261 84 L244 143 L257 180 M31 268 L74 283 M286 283 L329 268" stroke="#cdb9a1" stroke-width="2" opacity=".7" fill="none"/>
+  <path d="M144 64 L180 101 L216 64 L206 116 L180 109 L154 116 Z" fill="#382a27" stroke="#cdb9a1"/>
+  <path d="M180 101 V300" stroke="#cdb9a1" stroke-width="2" fill="none"/>
+  <path d="M177 106 H183 V117 H177 Z" fill="#cdb9a1"/>
+  <path d="M95 116 H265 V133 H95 Z" fill="#cdb9a1"/><path d="M122 175 L157 162 M238 175 L203 162" stroke="#cdb9a1" stroke-width="5"/>
+  <path d="M100 282 Q180 298 260 282" stroke="#cdb9a1" stroke-width="2" fill="none" opacity=".65"/>
+</svg>
