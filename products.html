@@ -21,6 +21,11 @@
     </section>
     <section class="section" aria-labelledby="catalog-title">
       <div class="section-head"><h2 id="catalog-title">All styles</h2><p>Original sample prices in PKR</p></div>
+      <div class="catalog-controls" id="catalog-controls" hidden>
+        <label>Search styles <input id="product-search" type="search" placeholder="Try denim or zipper" autocomplete="off"></label>
+        <label>Sort by <select id="product-sort"><option value="default">Original order</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="name">Name: A–Z</option></select></label>
+      </div>
+      <p id="product-count" aria-live="polite"></p>
       <ul class="grid" id="product-grid">
       <li class="card" data-price="7899" data-name="olive jacket">
         <img src="assets/olive-jacket.svg" alt="Olive Jacket illustration" width="360" height="400" loading="lazy">
@@ -63,5 +68,6 @@
       <p>TrendUp · Men's outerwear</p><p>Demonstration storefront · Sample prices only</p>
     </div>
   </footer>
+  <script src="catalog.js" defer></script>
 </body>
 </html>
