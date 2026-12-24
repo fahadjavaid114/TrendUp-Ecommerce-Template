@@ -25,7 +25,7 @@ python -m http.server 8000
 
 Then open `http://localhost:8000`.
 
-All runtime assets and page links are relative, so the template can also be served from a static-hosting subdirectory. No deployment is included.
+All runtime assets and page links are relative, so the template can also be served from a static-hosting subdirectory. The GitHub Pages demo serves the same static site.
 
 ## Page and file layout
 
