@@ -1,0 +1,5 @@
+# GitHub Pages publishes the original static website from the main branch.
+# Keep repository documentation and test fixtures out of the public website.
+exclude:
+  - README.md
+  - tests
