@@ -2,6 +2,8 @@
 
 A static e-commerce frontend template originally created for an Information and Communication Technology (ICT) course project by **Furqan Ahmed, Fahad Javaid, and M Saad**. The recovered website preserves the original TrendUp men's outerwear catalog and five-page structure, with updated layout, accessible navigation, and local illustrations.
 
+**Live demo:** [Open on GitHub Pages](https://fahadjavaid114.github.io/TrendUp-Ecommerce-Template/)
+
 ## Features
 
 - Responsive storefront home page and curated featured products.
