@@ -1,8 +1,8 @@
 # TrendUp — E-Commerce Frontend Template
 
-A static e-commerce frontend template originally created for an Information and Communication Technology (ICT) course project by **Furqan Ahmed, Fahad Javaid, and M Saad**. The recovered website preserves the original TrendUp men's outerwear catalog and five-page structure, with updated layout, accessible navigation, and local illustrations.
+**Live demo:** [https://fahadjavaid114.github.io/TrendUp-Ecommerce-Template/](https://fahadjavaid114.github.io/TrendUp-Ecommerce-Template/)
 
-**Live demo:** [Open on GitHub Pages](https://fahadjavaid114.github.io/TrendUp-Ecommerce-Template/)
+A static e-commerce frontend template originally created for an Information and Communication Technology (ICT) course project by **Furqan Ahmed, Fahad Javaid, and M Saad**. The recovered website preserves the original TrendUp men's outerwear catalog and five-page structure, with updated layout, accessible navigation, and local illustrations.
 
 ## Features
 
@@ -15,7 +15,14 @@ A static e-commerce frontend template originally created for an Information and 
 
 This is a **frontend storefront template, not a real shop**. It has no checkout, payment processing, inventory backend, account creation, message collection or live commercial pricing.
 
-## Run locally
+## Local run setup
+
+Clone the repository (or download its ZIP and open the extracted folder):
+
+```sh
+git clone https://github.com/fahadjavaid114/TrendUp-Ecommerce-Template.git
+cd TrendUp-Ecommerce-Template
+```
 
 No dependency installation or build step is required. Open `index.html` in a modern browser, or run a local static server from the repository root:
 
